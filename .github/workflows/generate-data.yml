@@ -1,5 +1,6 @@
 name: Générer données et miniatures
 on:
+  workflow_dispatch:
   push:
     paths: ["img/**", "generate_data.py"]
 permissions:
