@@ -3,7 +3,7 @@
   "theme": "nature",
   "defaultDisplayInGrid": true,
   "images": [
-    { "filename": "lac.jpg", "title": "Le lac", "description": "Au lever du soleil" },
-    { "filename": "foret.jpg", "title": "La forêt", "displayInGrid": false }
+    { "filename": "1-CARN4006.jpg", "title": "Le lac", "description": "Au lever du soleil" },
+    { "filename": "2-CARN4010.jpg", "title": "La forêt", "displayInGrid": false }
   ]
 }
