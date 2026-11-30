@@ -1,0 +1,9 @@
+{
+  "groupId": "test",
+  "theme": "nature",
+  "defaultDisplayInGrid": true,
+  "images": [
+    { "filename": "lac.jpg", "title": "Le lac", "description": "Au lever du soleil" },
+    { "filename": "foret.jpg", "title": "La forêt", "displayInGrid": false }
+  ]
+}
