@@ -1,0 +1,17 @@
+name: Générer données et miniatures
+on:
+  push:
+    paths: ["img/**", "generate_data.py"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python3 generate_data.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data thumbs
+          git diff --cached --quiet || (git commit -m "Mise à jour données et miniatures" && git push)

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galerie photo : nature, ville, sport, animaux, aviron…">
+  <title>Mes photos par moi</title>
+  <script>document.documentElement.dataset.mode=localStorage.mode||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")</script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>Mes photos par moi</h1>
+    <div class="bar">
+      <input type="search" id="searchInput" placeholder="Rechercher… (touche /)" aria-label="Rechercher des photos">
+      <button class="icon-btn" id="themeToggle" aria-label="Changer de thème">🌙</button>
+    </div>
+  </header>
+  <main>
+    <section class="panel" aria-label="Filtres">
+      <button class="pill filter-btn active" data-theme="all">Tout</button>
+      <button class="pill filter-btn" data-theme="mix">Mix</button>
+      <button class="pill filter-btn" data-theme="art">Art</button>
+      <button class="pill filter-btn" data-theme="nature">Nature</button>
+      <button class="pill filter-btn" data-theme="ville">Ville</button>
+      <button class="pill filter-btn" data-theme="sport">Sport</button>
+      <button class="pill filter-btn" data-theme="animaux">Animaux</button>
+      <a href="aviron.html" class="pill">Aviron →</a>
+    </section>
+    <p class="status" id="status" aria-live="polite">Chargement…</p>
+    <div class="photo-grid" id="photoGrid"></div>
+  </main>
+  <button class="icon-btn" id="topBtn" aria-label="Haut de page">↑</button>
+  <footer><p>&copy; 2025 Mes photos par moi. Tous droits réservés.</p></footer>
+  <script src="ui.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
