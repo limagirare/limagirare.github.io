@@ -1,9 +1,14 @@
 {
   "groupId": "test",
-  "theme": "nature",
+  "theme": "mobilisations",
   "defaultDisplayInGrid": true,
   "images": [
     { "filename": "1-CARN4006.jpg", "title": "Le lac", "description": "Au lever du soleil" },
     { "filename": "2-CARN4010.jpg", "title": "La forêt", "displayInGrid": false }
+    { "filename": "3-CARN4020.jpg", "title": "La forêt", "displayInGrid": false }
+    { "filename": "4-CARN4021.jpg", "title": "Le lac", "displayInGrid": false },
+    { "filename": "5-CARN4023.jpg", "title": "La forêt", "displayInGrid": false }
+    { "filename": "6-CARN4027.jpg", "title": "La forêt", "displayInGrid": false }
+    { "filename": "7-CARN4031.jpg", "title": "La forêt", "displayInGrid": false }
   ]
 }
