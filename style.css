@@ -20,6 +20,8 @@ main{max-width:1200px;margin:20px auto;padding:0 16px}
 img.loaded{opacity:1!important}
 .photo-info{padding:10px}.photo-info h3{margin:0 0 4px;font-size:1rem}.photo-info p{margin:0;font-size:.88rem;color:var(--muted)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+.insta{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px}
+.icon-btn.insta:hover{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);border-color:transparent;color:#fff}
 /* aviron */
 details.acc{background:var(--card);border-radius:10px;box-shadow:var(--shadow);margin-bottom:14px}
 details.acc summary{list-style:none;background:var(--accent);color:#fff;padding:14px 18px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-radius:10px;gap:10px}
