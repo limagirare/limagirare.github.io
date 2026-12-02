@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   input.addEventListener('input', debounce(render));
 
   try {
-    const res = await fetch('data/aviron.json');
+    const res = await fetch('data/aviron.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     events = await res.json();
     render();
