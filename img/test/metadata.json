@@ -4,11 +4,11 @@
   "defaultDisplayInGrid": true,
   "images": [
     { "filename": "1-CARN4006.jpg", "title": "Mobilisation 1" },
-    { "filename": "2-CARN4010.jpg", "title": "Mobilisation 2" },
-    { "filename": "3-CARN4020.jpg", "title": "Mobilisation 3" },
-    { "filename": "4-CARN4021.jpg", "title": "Mobilisation 4" },
-    { "filename": "5-CARN4023.jpg", "title": "Mobilisation 5" },
-    { "filename": "6-CARN4027.jpg", "title": "Mobilisation 6" },
-    { "filename": "7-CARN4031.jpg", "title": "Mobilisation 7" }
+    { "filename": "2-CARN4010.jpg", "title": "Mobilisation 2", "displayInGrid": false },
+    { "filename": "3-CARN4020.jpg", "title": "Mobilisation 3" , "displayInGrid": false},
+    { "filename": "4-CARN4021.jpg", "title": "Mobilisation 4" , "displayInGrid": false},
+    { "filename": "5-CARN4023.jpg", "title": "Mobilisation 5" , "displayInGrid": false},
+    { "filename": "6-CARN4027.jpg", "title": "Mobilisation 6", "displayInGrid": false },
+    { "filename": "7-CARN4031.jpg", "title": "Mobilisation 7", "displayInGrid": false }
   ]
 }
