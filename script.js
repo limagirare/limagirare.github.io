@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   addEventListener('hashchange', () => { readHash(); render(); });
 
   try {
-    const res = await fetch('data/gallery.json');
+    const res = await fetch('data/gallery.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     photos = await res.json();
     // compteurs sur les boutons de thème
