@@ -1,0 +1,14 @@
+{
+  "groupId": "rasso",
+  "theme": "mobilisations",
+  "defaultDisplayInGrid": true,
+  "images": [
+    { "filename": "1", "title": "Mobilisation 1" },
+    { "filename": "2", "title": "Mobilisation 2" },
+    { "filename": "3", "title": "Mobilisation 3" },
+    { "filename": "4", "title": "Mobilisation 4" },
+    { "filename": "5", "title": "Mobilisation 5" },
+    { "filename": "6", "title": "Mobilisation 6" },
+    { "filename": "7", "title": "Mobilisation 7" }
+  ]
+}
