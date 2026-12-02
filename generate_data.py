@@ -14,10 +14,24 @@ os.makedirs("data", exist_ok=True)
 
 def load(path):
     try:
-        with open(path, encoding="utf-8") as f:
+        with open(path, encoding="utf-8-sig") as f:
             return json.load(f)
     except (OSError, json.JSONDecodeError) as e:
         print(f"[!] {path} : {e}")
+
+def resolve(base, fn):
+    """Renvoie le vrai chemin du fichier, même si la casse du nom diffère (sinon None)."""
+    cur = base
+    for part in fn.replace("\\", "/").split("/"):
+        try:
+            names = os.listdir(cur)
+        except OSError:
+            return None
+        hit = part if part in names else next((n for n in names if n.lower() == part.lower()), None)
+        if hit is None:
+            return None
+        cur = f"{cur}/{hit}"
+    return cur if os.path.isfile(cur) else None
 
 def media(path):
     """Renvoie (thumb, largeur, hauteur) ; crée la miniature si besoin."""
@@ -49,11 +63,14 @@ gallery, pid = [], 1
 for gdir in dirs("img/*"):
     meta = load(f"{gdir}/metadata.json") if os.path.exists(f"{gdir}/metadata.json") else None
     if not meta:
+        if not os.path.exists(f"{gdir}/metadata.json") and not gdir.endswith("aviron_events"):
+            print(f"[!] {gdir} ignoré : pas de metadata.json")
         continue
+    print(f"[i] {gdir} : {len(meta.get('images', []))} image(s) déclarée(s)")
     for im in meta.get("images", []):
         fn = im.get("filename")
-        path = f"{gdir}/{fn}" if fn else None
-        if path and os.path.exists(path):
+        path = resolve(gdir, fn) if fn else None
+        if path:
             gallery.append(photo(pid, path,
                 title=im.get("title", "Titre inconnu"),
                 description=im.get("description", ""),
@@ -85,8 +102,8 @@ for edir in dirs("img/aviron_events/*"):
     photos = []
     for im in meta.get("photos", []):
         fn = im.get("filename")
-        path = f"{edir}/{fn}" if fn else None
-        if path and os.path.exists(path):
+        path = resolve(edir, fn) if fn else None
+        if path:
             photos.append(photo(pid, path,
                 title=im.get("title", ""), description=im.get("description", ""),
                 groupId=im.get("groupId", f"{eid}_default_group")))
