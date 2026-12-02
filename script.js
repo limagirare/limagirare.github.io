@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     list.forEach(p => {
       const item = document.createElement('div');
       item.className = 'photo-item'; item.tabIndex = 0; item.setAttribute('role', 'button');
-      item.append(lazyImg(p.thumb || p.src, p.title, p.w && 4, p.w && 3));
+      item.append(lazyImg(p.thumb || p.src, p.title));
       const info = document.createElement('div');
       info.className = 'photo-info';
       info.innerHTML = `<h3>${esc(p.title)}</h3><p>${esc(p.description)}</p>`;
