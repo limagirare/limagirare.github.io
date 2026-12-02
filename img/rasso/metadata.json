@@ -3,12 +3,25 @@
   "theme": "mobilisations",
   "defaultDisplayInGrid": true,
   "images": [
-    { "filename": "1", "title": "Mobilisation 1" },
-    { "filename": "2", "title": "Mobilisation 2" },
-    { "filename": "3", "title": "Mobilisation 3" },
-    { "filename": "4", "title": "Mobilisation 4" },
-    { "filename": "5", "title": "Mobilisation 5" },
-    { "filename": "6", "title": "Mobilisation 6" },
-    { "filename": "7", "title": "Mobilisation 7" }
+    { "filename": "1.jpg", "title": "discours profs" },
+    { "filename": "2.jpg", "title": "foule" },
+    { "filename": "3.jpg", "title": "foule" },
+    { "filename": "4.jpg", "title": "dicours prof" },
+    { "filename": "5.jpg", "title": "foule et accrochage de banderole" },
+    { "filename": "6.jpg", "title": "dicours prof" },
+    { "filename": "7.jpg", "title": "bubulle" },
+    { "filename": "8.jpg", "title": "discours parents" },
+    { "filename": "9.jpg", "title": "siammo tutti antifascisti" },
+    { "filename": "10.jpg", "title": "discours eleves" },
+    { "filename": "11.jpg", "title": "efondrement" },
+    { "filename": "12.jpg", "title": "efondrement" },
+    { "filename": "13.jpg", "title": "profs" },
+    { "filename": "14.jpg", "title": "foule et banderole" },
+    { "filename": "15.jpg", "title": "effondrement a sol" },
+    { "filename": "16.jpg", "title": "sitting" },
+    { "filename": "17.jpg", "title": "sloggans lycéens" },
+    { "filename": "18.jpg", "title": "denonciaation des violences policieres" },
+    { "filename": "19.jpg", "title": "sloggans lycéens" },
+    { "filename": "20.jpg","title":"accrochage de banderole"}
   ]
 }
